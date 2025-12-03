@@ -21,5 +21,3 @@ It will result in an error. However, this situation is unrealistic because all P
 ## Observation: _sort is mandatory to support but isn’t tested. Is it possible to include this?
 A: The _sort search parameter is ignored because there is no SearchParameter definition for this parameter in the IG.
 
-## Observation: Observation profiles do not test the combination of search parameters patient+code+_sort. As noted above, _sort doesn’t appear to be supported. If that’s not possible, it should at least test the patient+code combination.
-
