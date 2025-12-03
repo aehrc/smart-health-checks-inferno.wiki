@@ -1,3 +1,9 @@
+## About the data for the PATCH tests: 
+
+All data for these tests is kept in the generated demodata.yml file. This file has a section called "patch_body_list", which is a dictionary split by resourceType.
+To add data to this demodata file, you need to include a Bundle resource in JSON format with Parameters resources for the PATCH operation. You can check an example of this here: https://github.com/aehrc/smart-health-checks-inferno/blob/main/patch-bundle.json
+You can also update this file and then regenerate the suite. 
+
 ## How tests for CREATE interactions work
 This type of test uses data to send a POST request to the FHIR server with a request body. The request body consists of a FHIR resource in JSON format. This resource data can be added from the RESOURCE_BODY_LIST storage. This storage is populated with FHIR resources from the Implementation Guide source, as well as additional JSON files included via config.suite.extra_json_paths.
 When the POST request is sent, the suite waits for the response and then performs the following steps:
